@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        MVC XI - Cricket Auction
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <h1 class="logo">
+
+                <i class="fas fa-trophy"></i>
+
+                MVC XI
+
+            </h1>
+
+            <ul class="nav-menu">
+
+                <li>
+
+                    <a href="#home">
+                        Home
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#formats">
+                        Formats
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#about">
+                        About
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section
+        id="home"
+        class="hero"
+    >
+
+        <div class="hero-content">
+
+            <h2>
+                Welcome to MVC XI
+            </h2>
+
+            <p>
+                The Ultimate Cricket Auction Experience
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FORMATS -->
+
+    <section
+        id="formats"
+        class="formats-section"
+    >
+
+        <div class="container">
+
+            <h2>
+                Select Your Format
+            </h2>
+
+            <div class="format-grid">
+
+                <!-- ODI -->
+
+                <div
+                    class="format-card"
+                    data-format="odi"
+                >
+
+                    <i class="fas fa-circle"></i>
+
+                    <h3>
+                        ODI
+                    </h3>
+
+                    <p>
+                        50 Over Cricket
+                    </p>
+
+                </div>
+
+                <!-- TEST -->
+
+                <div
+                    class="format-card"
+                    data-format="test"
+                >
+
+                    <i class="fas fa-shield-alt"></i>
+
+                    <h3>
+                        TEST
+                    </h3>
+
+                    <p>
+                        Red Ball Cricket
+                    </p>
+
+                </div>
+
+                <!-- T20I -->
+
+                <div
+                    class="format-card"
+                    data-format="t20i"
+                >
+
+                    <i class="fas fa-bolt"></i>
+
+                    <h3>
+                        T20I
+                    </h3>
+
+                    <p>
+                        Fast Paced Cricket
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HOW TO PLAY -->
+
+    <section class="how-to-play">
+
+        <div class="container">
+
+            <h2>
+                How To Play
+            </h2>
+
+            <div class="features-grid">
+
+                <div class="feature">
+
+                    <i class="fas fa-gavel"></i>
+
+                    <h3>
+                        Smart Auction
+                    </h3>
+
+                    <p>
+                        Make Your Squad strategically against
+                        the AI computer and build
+                        the strongest team.
+                    </p>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fas fa-users"></i>
+
+                    <h3>
+                        Build Squad
+                    </h3>
+
+                    <p>
+                        Create your dream 15-player
+                        squad using your Kaudi budget.
+                    </p>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fas fa-trophy"></i>
+
+                    <h3>
+                        Become Champion
+                    </h3>
+
+                    <p>
+                        Highest average Playing XI
+                        rating wins the tournament.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section
+        id="about"
+        class="about"
+    >
+
+        <div class="container">
+
+            <h2>
+                About Cricket
+            </h2>
+
+            <p>
+                Cricket is one of the most popular and celebrated sports in the world, enjoyed by millions of fans across different countries and cultures. Played between two teams of eleven players, the game combines skill, strategy, patience, teamwork, and excitement. From the calm intensity of Test cricket to the fast-paced thrill of T20 matches, cricket offers a unique experience in every format. Legendary players, unforgettable rivalries, iconic stadiums, and historic tournaments have made cricket more than just a sport — it is an emotion for many fans. MVC XI brings this excitement into a virtual auction experience where you can build your dream squad, compete against intelligent AI Mind, manage your Kaudi wisely, and create the strongest Playing XI to become the ultimate cricket champion.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- GAME CONTAINER -->
+
+    <div
+        id="gameContainer"
+        class="game-container"
+    >
+
+        <div class="auction-layout">
+
+            <!-- COMPUTER -->
+
+            <div class="squad-panel">
+
+                <h3 class="squad-title">
+
+                    <i class="fas fa-robot"></i>
+
+                    Computer Squad
+
+                </h3>
+
+                <div class="kaudi-box">
+
+                    Kaudi :
+                    <span id="computerKaudi">
+                        100L
+                    </span>
+
+                </div>
+
+                <div
+                    id="computerSquadList"
+                    class="squad-list"
+                ></div>
+
+            </div>
+
+            <!-- CENTER -->
+
+            <div
+                id="auctionInfo"
+                class="auction-info"
+            >
+
+                <div id="auctionContent">
+
+                    <h2>
+                        Start Auction
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <!-- USER -->
+
+            <div class="squad-panel">
+
+                <h3 class="squad-title">
+
+                    <i class="fas fa-user"></i>
+
+                    Your Squad
+
+                </h3>
+
+                <div class="kaudi-box">
+
+                    Kaudi :
+                    <span id="userKaudi">
+                        100L
+                    </span>
+
+                </div>
+
+                <div
+                    id="userSquadList"
+                    class="squad-list"
+                ></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- NOTIFICATION -->
+
+    <div
+        id="notification"
+        class="notification"
+    ></div>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <p>
+                    © 2026 MVC XI
+                </p>
+
+                <a
+                    href="credits.html"
+                    class="credits-btn"
+                >
+                    Credits
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

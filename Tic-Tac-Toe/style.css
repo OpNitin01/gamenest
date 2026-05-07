@@ -1,0 +1,423 @@
+/* =========================
+   Global Styling
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        radial-gradient(circle at top,
+            #161633 0%,
+            #0b0f1f 45%,
+            #05060d 100%);
+
+    color: #d19cff;
+
+    font-family: "Courier New", monospace;
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+}
+
+/* =========================
+   Navbar
+========================= */
+
+nav {
+    width: 100%;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+
+    padding: 18px 20px;
+
+    background: rgba(10, 15, 28, 0.92);
+
+    backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid rgba(209, 156, 255, 0.2);
+
+    box-shadow:
+        0 0 18px rgba(209, 156, 255, 0.35);
+}
+
+.navLogo {
+    text-align: center;
+
+    font-size: 2rem;
+    font-weight: bold;
+
+    color: #d19cff;
+
+    text-shadow:
+        0 0 12px rgba(209, 156, 255, 0.7);
+}
+
+/* =========================
+   Utility
+========================= */
+
+.hidden {
+    display: none;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================
+   Home Screen
+========================= */
+
+.homeScreen {
+    min-height: 100vh;
+
+    padding: 120px 20px 40px;
+}
+
+.homeCard {
+    width: 100%;
+    max-width: 650px;
+
+    text-align: center;
+
+    padding: 40px 30px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(16, 20, 35, 0.92);
+
+    border: 1px solid rgba(209, 156, 255, 0.18);
+
+    box-shadow:
+        0 0 25px rgba(209, 156, 255, 0.15);
+}
+
+.homeCard h1 {
+    font-size: 3rem;
+
+    margin-bottom: 20px;
+
+    color: #f1cfff;
+
+    text-shadow:
+        0 0 15px rgba(209, 156, 255, 0.8);
+}
+
+.homeCard p {
+    font-size: 1.1rem;
+
+    line-height: 1.7;
+
+    color: #c9c9d4;
+
+    margin-bottom: 30px;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+button {
+    background:
+        linear-gradient(135deg,
+            #8a2be2,
+            #d19cff);
+
+    color: white;
+
+    border: none;
+
+    padding: 14px 28px;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+    box-shadow:
+        0 0 15px rgba(209, 156, 255, 0.35);
+}
+
+button:hover {
+    transform:
+        translateY(-3px) scale(1.04);
+
+    box-shadow:
+        0 0 25px rgba(209, 156, 255, 0.7);
+}
+
+/* =========================
+   Game Layout
+========================= */
+
+#gameScreen {
+    padding:
+        130px 20px 40px;
+}
+
+.gameWrapper {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 50px;
+
+    flex-wrap: wrap;
+}
+
+/* =========================
+   Game Board
+========================= */
+
+.container {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(90px, 10vw));
+
+    grid-template-rows:
+        repeat(3, minmax(90px, 10vw));
+
+    background:
+        rgba(18, 18, 40, 0.7);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 0 30px rgba(209, 156, 255, 0.2);
+}
+
+.box {
+    border: 2px solid #d19cff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+
+    position: relative;
+}
+
+.box:hover {
+    background:
+        rgba(209, 156, 255, 0.12);
+}
+
+.boxtext {
+    font-size: clamp(2rem, 5vw, 4.5rem);
+
+    color: #f1cfff;
+
+    text-shadow:
+        0 0 15px rgba(209, 156, 255, 0.8);
+}
+
+/* =========================
+   Remove Borders
+========================= */
+
+.br-0 {
+    border-right: 0;
+}
+
+.bl-0 {
+    border-left: 0;
+}
+
+.bt-0 {
+    border-top: 0;
+}
+
+.bb-0 {
+    border-bottom: 0;
+}
+
+/* =========================
+   Game Info Panel
+========================= */
+
+.gameInfo {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 35px 30px;
+
+    border-radius: 22px;
+
+    background:
+        rgba(16, 20, 35, 0.92);
+
+    border: 1px solid rgba(209, 156, 255, 0.15);
+
+    box-shadow:
+        0 0 20px rgba(209, 156, 255, 0.12);
+}
+
+.gameInfo h2 {
+    font-size: 2rem;
+
+    color: #f1cfff;
+}
+
+.info {
+    font-size: 1.5rem;
+
+    text-align: center;
+
+    color: #d19cff;
+
+    text-shadow:
+        0 0 10px rgba(209, 156, 255, 0.7);
+}
+
+.buttonGroup {
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+}
+
+/* =========================
+   Winner GIF
+========================= */
+
+.imgbox img {
+    width: 0;
+
+    transition: width 0.8s ease-in-out;
+
+    border-radius: 20px;
+
+    margin-top: 10px;
+}
+
+/* =========================
+   Winning Line
+========================= */
+
+.line {
+    position: absolute;
+
+    background-color: #f1cfff;
+
+    height: 4px;
+
+    border-radius: 10px;
+
+    width: 0;
+
+    transition: all 0.5s ease-in-out;
+
+    box-shadow:
+        0 0 15px rgba(241, 207, 255, 0.9);
+}
+
+/* =========================
+   Tablet Responsive
+========================= */
+
+@media (max-width: 900px) {
+
+    .gameWrapper {
+        flex-direction: column;
+    }
+
+    .gameInfo {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .homeCard h1 {
+        font-size: 2.4rem;
+    }
+
+}
+
+/* =========================
+   Mobile Responsive
+========================= */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 15px;
+    }
+
+    .navLogo {
+        font-size: 1.5rem;
+    }
+
+    .homeCard {
+        padding: 30px 20px;
+    }
+
+    .homeCard h1 {
+        font-size: 2rem;
+        line-height: 1.3;
+    }
+
+    .homeCard p {
+        font-size: 0.95rem;
+    }
+
+    .container {
+        grid-template-columns:
+            repeat(3, minmax(80px, 28vw));
+
+        grid-template-rows:
+            repeat(3, minmax(80px, 28vw));
+    }
+
+    .gameInfo {
+        padding: 25px 18px;
+    }
+
+    .info {
+        font-size: 1.2rem;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .buttonGroup {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .imgbox img {
+        max-width: 220px;
+    }
+
+}
